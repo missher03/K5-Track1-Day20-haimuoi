@@ -1,9 +1,9 @@
 # Nhóm
 
-| | Họ tên | GitHub |
-|---|---|---|
-| Người 1 | Nguyễn Văn Quốc | `[điền GitHub Người 1]` |
-| Người 2 | `[điền họ tên Người 2]` | `[điền GitHub Người 2]` |
+| | Họ tên | Mã học viên | GitHub |
+|---|---|---|---|
+| Người 1 | Nguyễn Văn Quốc | 2A202603864 | `missher03` |
+| Người 2 | Vũ Quốc Đạt | 2A202603515 | `Datvu02` |
 
 ## Ai làm phần nào
 
