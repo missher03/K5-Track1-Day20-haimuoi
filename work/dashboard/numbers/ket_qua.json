@@ -1,0 +1,53 @@
+{
+  "N5_A_so_phien_ge2": [
+    327,
+    573
+  ],
+  "N5_B_so_ngay_ge2": [
+    412,
+    674
+  ],
+  "top_phien_nhieu_nhat": {
+    "HV34D7BF": 51,
+    "HV413E00": 46,
+    "HVA200A4": 42,
+    "HV4CB043": 31,
+    "HV344230": 21
+  },
+  "W1_retention": [
+    216,
+    600
+  ],
+  "W1_retention_chi_hanh_vi_hoc": [
+    205,
+    584
+  ],
+  "N4": {
+    "mo_so": 113,
+    "viet_>=1_y": 25,
+    "active_toan_ky": 674,
+    "active_tu_17_11": 314,
+    "mo/active_toan_ky": 0.1677,
+    "mo/active_tu_17_11": 0.3599,
+    "viet/active_toan_ky": 0.0371,
+    "viet/active_tu_17_11": 0.0796,
+    "viet/nguoi_mo_so": 0.2212
+  },
+  "so_review_lai_ge2": [
+    16,
+    25
+  ],
+  "video": {
+    "cap_da_mo": 4931,
+    "cap_co_phat": 2935,
+    "cap_xem_>=80%": 2095,
+    "tren_cap_da_mo": 0.4249
+  },
+  "chat": {
+    "tong_tin": 2049,
+    "tin_bam_nut_theo_mau": 526,
+    "ti_le_bam_nut": 0.2567,
+    "nguoi_co_tin_tu_viet": 261,
+    "nguoi_co_bat_ky_tin": 291
+  }
+}
