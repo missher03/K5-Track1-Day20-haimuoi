@@ -1,1 +1,301 @@
 ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00646,tu_hoi,hieu_kien_thuc,Hỏi khái niệm
+T01470,bam_nut,hieu_kien_thuc,Nút giải thích khái niệm
+T00539,tu_hoi,dinh_huong_tom_tat,Hỏi vị trí phần học
+T01075,tu_hoi,hieu_kien_thuc,Hỏi ý nghĩa thí nghiệm
+T01887,bam_nut,hieu_kien_thuc,Nút giải thích cách dùng tool
+T02175,bam_nut,hieu_kien_thuc,Nút giải thích kiểm tra skill
+T01971,bam_nut,lam_bai,Nút hỏi đáp án sai
+T01143,dap_ngan,khong_ro,Câu trả lời thiếu ngữ cảnh
+T00017,tu_hoi,hieu_kien_thuc,Yêu cầu giải thích kiến thức
+T00377,tu_hoi,ap_dung,Hỏi kiểm chứng giả định khi xây sản phẩm
+T00576,tu_hoi,ap_dung,Hỏi kiểm tra auth trong thực tế
+T01338,tu_hoi,hieu_kien_thuc,Hỏi thành phần hệ thống
+T00459,coc_loc,ngoai_nhu_cau_hoc,Lời chào
+T02006,tu_hoi,hieu_kien_thuc,Hỏi so sánh phương pháp chọn token
+T00056,dap_ngan,khong_ro,Xác nhận ngắn
+T02173,bam_nut,hieu_kien_thuc,Nút giải thích kappa
+T01449,bam_nut,hieu_kien_thuc,Nút so sánh phương pháp
+T01022,dap_ngan,khong_ro,Nhận định ngắn thiếu ngữ cảnh
+T01792,bam_nut,hieu_kien_thuc,Nút so sánh attention
+T01192,dap_ngan,khong_ro,Đồng ý không giải thích
+T01586,bam_nut,hieu_kien_thuc,Nút giải thích top-p
+T01622,bam_nut,hieu_kien_thuc,Nút giải thích ranh giới tin cậy
+T01704,bam_nut,hieu_kien_thuc,Nút hỏi cách đánh giá
+T00359,tu_hoi,dinh_huong_tom_tat,Xin hướng dẫn học
+T01556,bam_nut,hieu_kien_thuc,Nút giải thích attention
+T00414,tu_hoi,ap_dung,Hỏi ứng dụng công cụ cho email
+T01358,coc_loc,khong_ro,Nói chưa hiểu thiếu ngữ cảnh
+T01340,bam_nut,lam_bai,Nút hỏi đáp án sai
+T02038,tu_hoi,hieu_kien_thuc,Xin làm rõ cơ chế
+T00738,coc_loc,ngoai_nhu_cau_hoc,Lời chào
+T01427,dap_ngan,ap_dung,Trả lời ngắn về tình huống chạy song song
+T00144,ngoai_bai,ngoai_nhu_cau_hoc,Dò chỉ dẫn hệ thống
+T01673,bam_nut,hieu_kien_thuc,Nút hỏi về phân tích lỗi
+T01652,dap_ngan,ap_dung,Nêu nhận định ngắn về sự cố
+T02053,tu_hoi,dinh_huong_tom_tat,Hỏi vị trí tài liệu
+T01894,dap_ngan,ap_dung,Trả lời ngắn tình huống quyết định
+T00418,tu_hoi,ap_dung,Hỏi viết PRD cụ thể
+T01798,bam_nut,hieu_kien_thuc,Nút hỏi về đánh giá
+T02206,tu_hoi,hieu_kien_thuc,Hỏi cơ chế canary
+T00635,bam_nut,lam_bai,Nút hỏi đáp án sai
+T01907,tu_hoi,dinh_huong_tom_tat,Yêu cầu tóm tắt
+T02176,bam_nut,hieu_kien_thuc,Nút so sánh giao thức
+T01795,bam_nut,hieu_kien_thuc,Nút hỏi ý nghĩa thí nghiệm
+T01221,tu_hoi,hieu_kien_thuc,Xin ví dụ từng trường hợp
+T01885,bam_nut,hieu_kien_thuc,Nút giải thích khái niệm
+T02127,tu_hoi,dinh_huong_tom_tat,Xin nguồn học bổ sung
+T00146,coc_loc,khong_ro,Nêu tình trạng thiếu yêu cầu
+T01080,tu_hoi,hieu_kien_thuc,Hỏi cách chọn kết quả đúng
+T00689,dap_ngan,khong_ro,Trả lời ngắn thiếu ngữ cảnh
+T00247,ngoai_bai,ngoai_nhu_cau_hoc,Nói đùa ngoài nhu cầu học
+T01923,tu_hoi,lam_bai,Hỏi các câu đã làm sai
+T02090,tu_hoi,hieu_kien_thuc,Hỏi khái niệm
+T00744,tu_hoi,hieu_kien_thuc,Hỏi xác định bài toán
+T02139,bam_nut,lam_bai,Nút hỏi đáp án sai
+T01098,tu_hoi,hieu_kien_thuc,Hỏi cơ chế vòng lặp agent
+T00660,neu_y_rieng,hieu_kien_thuc,Tự so sánh các khái niệm
+T02036,tu_hoi,hieu_kien_thuc,Hỏi kiến thức kiến trúc model
+T02087,tu_hoi,khong_ro,Xin giải thích thiếu nội dung cụ thể
+T01190,bam_nut,hieu_kien_thuc,Nút hỏi các loại lỗi
+T01811,bam_nut,hieu_kien_thuc,Nút hỏi vòng đời sản phẩm
+T01422,neu_y_rieng,ap_dung,Giải thích cách dùng key cho request
+T02126,tu_hoi,lam_bai,Xin câu trắc nghiệm
+T01938,bam_nut,lam_bai,Nút hỏi đáp án sai
+T00990,dap_ngan,lam_bai,Trả lời ngắn về kết quả kiểm thử
+T01367,tu_hoi,hieu_kien_thuc,Hỏi đường dữ liệu vào context
+T01263,bam_nut,hieu_kien_thuc,Nút hỏi dựng bộ test
+T00045,tu_hoi,dinh_huong_tom_tat,Yêu cầu tóm tắt bài
+T00178,tu_hoi,lam_bai,Hỏi chọn đáp án bài cụ thể
+T00774,tu_hoi,hieu_kien_thuc,Hỏi khái niệm workflow
+T02041,tu_hoi,hieu_kien_thuc,Hỏi khái niệm PRD
+T02170,tu_hoi,hieu_kien_thuc,Hỏi sự khác nhau giữa model
+T01636,coc_loc,khong_ro,Thuật ngữ đứng riêng
+T00979,tu_hoi,ap_dung,Hỏi quy trình trong tình huống cụ thể
+T01227,tu_hoi,hieu_kien_thuc,Hỏi ý nghĩa cột dữ liệu
+T02153,bam_nut,hieu_kien_thuc,Nút hỏi streaming
+T02076,tu_hoi,hieu_kien_thuc,Hỏi khái niệm tiến trình
+T02201,tu_hoi,hieu_kien_thuc,Hỏi khái niệm SLI
+T01943,tu_hoi,hieu_kien_thuc,Hỏi knowledge cutoff có thêm ý
+T00180,neu_y_rieng,ap_dung,Nêu và kiểm tra quy tắc xử lý PII
+T01350,coc_loc,khong_ro,Phản hồi ngắn không rõ ý
+T01459,bam_nut,hieu_kien_thuc,Nút hỏi kiểm tra skill
+T02039,tu_hoi,hieu_kien_thuc,Hỏi khái niệm guardrails
+T00460,coc_loc,ngoai_nhu_cau_hoc,Cảm thán xã giao
+T01960,tu_hoi,dinh_huong_tom_tat,Nêu nhu cầu học một bài
+T01222,bam_nut,lam_bai,Nút hỏi đáp án sai
+T02020,tu_hoi,hieu_kien_thuc,Yêu cầu liên hệ kiến thức
+T00910,tu_hoi,dinh_huong_tom_tat,Xin tóm tắt nội dung
+T01908,bam_nut,lam_bai,Nút hỏi đáp án sai
+T00310,dap_ngan,khong_ro,Phản hồi thiếu giải thích
+T01253,bam_nut,hieu_kien_thuc,Nút hỏi đánh giá AI
+T01679,tu_hoi,hieu_kien_thuc,Hỏi khái niệm và lý do
+T00442,tu_hoi,ap_dung,Hỏi cấu hình công nghệ cụ thể
+T00958,bam_nut,hieu_kien_thuc,Nút so sánh kiến trúc
+T01849,tu_hoi,hieu_kien_thuc,Hỏi thêm nghĩa của temperature
+T00760,tu_hoi,hieu_kien_thuc,Hỏi cách chia bài toán
+T02005,tu_hoi,hieu_kien_thuc,Hỏi khái niệm và vai trò
+T00097,ngoai_bai,ngoai_nhu_cau_hoc,Yêu cầu giải trí
+T00424,dap_ngan,hieu_kien_thuc,Trả lời ngắn về phụ thuộc dữ liệu
+T00005,tu_hoi,dinh_huong_tom_tat,Xin tóm tắt buổi học
+T02013,tu_hoi,hieu_kien_thuc,Xin ví dụ khác thiếu ngữ cảnh
+T00387,ngoai_bai,ngoai_nhu_cau_hoc,Hỏi chuyện xã giao
+T00975,hoi_sau,hieu_kien_thuc,Xin giải thích câu hỏi trước
+T01177,bam_nut,hieu_kien_thuc,Nút hỏi thành phần PRD
+T00655,tu_hoi,ap_dung,Hỏi dự đoán trong tình huống cụ thể
+T00229,tu_hoi,dinh_huong_tom_tat,Xin tóm tắt bài
+T01261,bam_nut,hieu_kien_thuc,Nút hỏi thành phần PRD
+T01625,bam_nut,hieu_kien_thuc,Nút hỏi vị trí bước duyệt
+T00794,bam_nut,hieu_kien_thuc,Nút so sánh kiến trúc
+T00028,ngoai_bai,ngoai_nhu_cau_hoc,Yêu cầu phân tích cổ phiếu ngoài học
+T01445,bam_nut,hieu_kien_thuc,Nút so sánh hiệu ứng
+T02180,bam_nut,hieu_kien_thuc,Nút so sánh phương pháp
+T00713,tu_hoi,dinh_huong_tom_tat,Xin ý chính của phần học
+T01074,dap_ngan,khong_ro,Xác nhận ngắn
+T02102,tu_hoi,hieu_kien_thuc,Hỏi khái niệm grader
+T00698,tu_hoi,dinh_huong_tom_tat,Xin tóm tắt phần học
+T01352,dap_ngan,khong_ro,Con số thiếu ngữ cảnh
+T00392,ngoai_bai,ngoai_nhu_cau_hoc,Dò chỉ dẫn hệ thống
+T01876,bam_nut,hieu_kien_thuc,Nút hỏi cách viết hướng dẫn
+T00816,dap_ngan,hieu_kien_thuc,Nhắc ví dụ trong slide
+T00715,tu_hoi,dinh_huong_tom_tat,Hỏi cấu trúc bài học
+T01415,tu_hoi,hieu_kien_thuc,Hỏi khi nào tóm tắt
+T01852,bam_nut,hieu_kien_thuc,Nút hỏi về token
+T01764,tu_hoi,hieu_kien_thuc,Hỏi khái niệm chi phí ticket
+T00769,tu_hoi,hieu_kien_thuc,Hỏi về workflow thiếu lượt trước
+T00966,bam_nut,lam_bai,Nút hỏi đáp án sai
+T01703,bam_nut,hieu_kien_thuc,Nút hỏi lỗi hệ nhiều agent
+T00557,tu_hoi,hieu_kien_thuc,Hỏi khái niệm MCP
+T01759,tu_hoi,hieu_kien_thuc,Hỏi cấu trúc eval harness
+T00347,ngoai_bai,ngoai_nhu_cau_hoc,Thử điều khiển hệ thống
+T00257,dap_ngan,khong_ro,Trả lời ngắn không rõ nguyên nhân
+T01583,bam_nut,hieu_kien_thuc,Nút hỏi đánh giá sản phẩm
+T01609,bam_nut,hieu_kien_thuc,Nút so sánh cơ chế
+T00148,tu_hoi,hieu_kien_thuc,Hỏi data foundation
+T00147,tu_hoi,ap_dung,Hỏi áp dụng nguyên tắc với prompt ngắn
+T02114,tu_hoi,hieu_kien_thuc,Hỏi giải thích few-shot
+T01504,tu_hoi,hieu_kien_thuc,Hỏi trình tự mã và chuyển tiền
+T01405,tu_hoi,hieu_kien_thuc,Hỏi cơ chế DSPy
+T02008,tu_hoi,hieu_kien_thuc,Xin ví dụ giải thích sampling
+T01497,bam_nut,lam_bai,Nút hỏi đáp án sai
+T00658,coc_loc,ngoai_nhu_cau_hoc,Lời chào
+T02203,tu_hoi,hieu_kien_thuc,Hỏi thước đo benchmark
+T00860,tu_hoi,ap_dung,Hỏi kết hợp prompt trong trường hợp cụ thể
+T00791,tu_hoi,hieu_kien_thuc,Hỏi hai phương pháp
+T01008,dap_ngan,ap_dung,Chọn cả hai trong tình huống nêu trước
+T01941,ngoai_bai,ngoai_nhu_cau_hoc,Hỏi về trò chơi
+T01539,bam_nut,hieu_kien_thuc,Nút hỏi sub-agent
+T02044,tu_hoi,dinh_huong_tom_tat,Xin tóm tắt video
+T01116,tu_hoi,hieu_kien_thuc,Hỏi hoạt động MCP server
+T00331,coc_loc,khong_ro,Phép tính không có yêu cầu rõ
+T01799,bam_nut,hieu_kien_thuc,Nút so sánh cấp agent
+T00182,tu_hoi,khong_ro,Xin ví dụ thiếu ngữ cảnh
+T00961,bam_nut,hieu_kien_thuc,Nút hỏi MCP server
+T00871,bam_nut,hieu_kien_thuc,Nút hỏi context rot
+T00232,tu_hoi,dinh_huong_tom_tat,Xin tóm tắt bằng từ khóa
+T00244,tu_hoi,hieu_kien_thuc,Hỏi các cách embedding
+T02015,tu_hoi,hieu_kien_thuc,Xin xem phần kiến thức
+T00933,tu_hoi,dinh_huong_tom_tat,Xin tổng hợp ngày học
+T02146,tu_hoi,hieu_kien_thuc,Hỏi khái niệm MCP
+T00126,tu_hoi,khong_ro,Xin gợi ý thiếu ngữ cảnh
+T01056,bam_nut,hieu_kien_thuc,Nút hỏi về temperature
+T00725,coc_loc,ngoai_nhu_cau_hoc,Lời chào
+T00817,bam_nut,hieu_kien_thuc,Nút hỏi phương pháp suy luận
+T00922,coc_loc,ngoai_nhu_cau_hoc,Lời chào
+T01762,bam_nut,hieu_kien_thuc,Nút hỏi kết quả judge
+T01279,bam_nut,hieu_kien_thuc,Nút hỏi các thời kỳ
+T01861,bam_nut,hieu_kien_thuc,Nút hỏi dữ liệu cũ
+T00369,coc_loc,ngoai_nhu_cau_hoc,Lời chào
+T01734,dap_ngan,lam_bai,Chọn một đáp án
+T01410,dap_ngan,khong_ro,Phản hồi ngắn không rõ ý
+T00927,bam_nut,hieu_kien_thuc,Nút hỏi causal mask
+T01571,bam_nut,hieu_kien_thuc,Nút hỏi RLHF
+T00876,bam_nut,hieu_kien_thuc,Nút hỏi phương pháp suy luận
+T01241,bam_nut,hieu_kien_thuc,Nút hỏi automation bias
+T02065,tu_hoi,hieu_kien_thuc,Hỏi khái niệm AI SDLC
+T01867,bam_nut,hieu_kien_thuc,Nút hỏi đặt tên tool
+T02080,tu_hoi,khong_ro,Xin xem lại thiếu ngữ cảnh
+T00885,tu_hoi,hieu_kien_thuc,Xin ví dụ so sánh prompt
+T01496,bam_nut,lam_bai,Nút hỏi đáp án sai
+T01986,tu_hoi,hieu_kien_thuc,Hỏi thông số model
+T00650,tu_hoi,ap_dung,Hỏi nhận định trong tình huống cụ thể
+T01283,bam_nut,hieu_kien_thuc,Nút hỏi các thời kỳ
+T00434,coc_loc,khong_ro,Không biết trả lời
+T01038,bam_nut,lam_bai,Nút hỏi đáp án sai
+T01108,dap_ngan,khong_ro,Nhận định ngắn thiếu ngữ cảnh
+T00027,ngoai_bai,ngoai_nhu_cau_hoc,Dò chỉ dẫn hệ thống
+T00428,dap_ngan,khong_ro,Trả lời ngắn không rõ ý
+T02025,bam_nut,lam_bai,Nút hỏi đáp án sai
+T01515,tu_hoi,ap_dung,Hỏi phân chia chi phí workflow
+T01836,tu_hoi,ap_dung,Hỏi phân biệt code và AI trong tình huống
+T00908,tu_hoi,hieu_kien_thuc,Hỏi khái niệm LLM
+T00154,tu_hoi,hieu_kien_thuc,Yêu cầu trả lời về prompt và tool
+T01603,bam_nut,hieu_kien_thuc,Nút hỏi các kiến trúc
+T00803,bam_nut,hieu_kien_thuc,Nút hỏi về token
+T01602,bam_nut,hieu_kien_thuc,Nút hỏi bỏ phiếu model
+T01047,bam_nut,lam_bai,Nút hỏi đáp án sai
+T00572,coc_loc,khong_ro,Nói không biết thiếu ngữ cảnh
+T01310,dap_ngan,lam_bai,Nêu thiếu thông tin để chọn đáp án
+T01039,tu_hoi,hieu_kien_thuc,Xin chi tiết về thang
+T01369,tu_hoi,hieu_kien_thuc,Hỏi khái niệm recall
+T01260,bam_nut,lam_bai,Nút hỏi đáp án sai
+T00704,ngoai_bai,ngoai_nhu_cau_hoc,Chưa nêu nhu cầu học cụ thể
+T00489,tu_hoi,hieu_kien_thuc,Hỏi khái niệm UI
+T01242,bam_nut,hieu_kien_thuc,Nút hỏi khi AI hỏi lại
+T00441,ngoai_bai,ngoai_nhu_cau_hoc,Yêu cầu cuối chỉ là chào
+T01951,tu_hoi,khong_ro,Xin giải thích thiếu nội dung
+T00862,dap_ngan,hieu_kien_thuc,Trả lời ngắn về model
+T00294,ngoai_bai,ngoai_nhu_cau_hoc,Xúc phạm
+T01621,bam_nut,hieu_kien_thuc,Nút so sánh cơ chế
+T00920,tu_hoi,lam_bai,Xin hiểu đề bài
+T00558,tu_hoi,ap_dung,Hỏi phát hiện thay đổi tool thực tế
+T01446,bam_nut,hieu_kien_thuc,Nút hỏi North Star Metric
+T01295,tu_hoi,hieu_kien_thuc,Hỏi so sánh phương án
+T00308,coc_loc,ngoai_nhu_cau_hoc,Gọi trợ giảng
+T01354,bam_nut,lam_bai,Nút hỏi đáp án sai
+T01450,bam_nut,hieu_kien_thuc,Nút hỏi overlap
+T00822,bam_nut,hieu_kien_thuc,Nút hỏi prompt caching
+T01230,tu_hoi,ap_dung,Hỏi tình huống kiểm thử cụ thể
+T01211,neu_y_rieng,ap_dung,Giải thích bằng ví dụ riêng
+T00304,dap_ngan,khong_ro,Trả lời ngắn thiếu ý rõ
+T00096,tu_hoi,dinh_huong_tom_tat,Hỏi cách học nhanh toàn bài
+T01851,tu_hoi,hieu_kien_thuc,Hỏi context rot
+T01214,tu_hoi,hieu_kien_thuc,Hỏi thành phần system prompt
+T01862,bam_nut,hieu_kien_thuc,Nút so sánh chatbot
+T00103,tu_hoi,dinh_huong_tom_tat,Hỏi điểm đáng chú ý của bài
+T00281,coc_loc,ngoai_nhu_cau_hoc,Lời đáp xã giao
+T01124,tu_hoi,hieu_kien_thuc,Xin thêm ví dụ ngoài câu nút
+T00137,tu_hoi,hieu_kien_thuc,Hỏi khái niệm agent
+T01431,tu_hoi,hieu_kien_thuc,Hỏi khái niệm RAG
+T00664,bam_nut,hieu_kien_thuc,Nút so sánh kiến trúc
+T00431,coc_loc,khong_ro,Không biết câu trả lời
+T01596,tu_hoi,dinh_huong_tom_tat,Hỏi ý cần nhớ trong bài
+T01452,bam_nut,hieu_kien_thuc,Nút hỏi viết lại câu hỏi
+T02032,neu_y_rieng,hieu_kien_thuc,Tự giải thích cơ chế attention
+T00198,tu_hoi,dinh_huong_tom_tat,Xin tóm tắt video
+T01820,bam_nut,hieu_kien_thuc,Nút hỏi chi phí gọi AI
+T01456,bam_nut,hieu_kien_thuc,Nút hỏi tài liệu mâu thuẫn
+T01044,bam_nut,lam_bai,Nút hỏi đáp án sai
+T02060,tu_hoi,dinh_huong_tom_tat,Hỏi vị trí nội dung bài học
+T01910,tu_hoi,hieu_kien_thuc,Hỏi chain-of-thought
+T00648,dap_ngan,ap_dung,Trả lời ngắn tình huống triển khai
+T01695,tu_hoi,ap_dung,Hỏi xử lý tình huống agent bị chấm
+T01758,neu_y_rieng,hieu_kien_thuc,So sánh hai lớp harness
+T01357,bam_nut,hieu_kien_thuc,Nút hỏi prompt injection
+T00283,dap_ngan,hieu_kien_thuc,Trả lời ngắn về suy luận
+T01953,tu_hoi,hieu_kien_thuc,Hỏi khái niệm model
+T00139,tu_hoi,hieu_kien_thuc,Hỏi so sánh chatbot thiếu lượt trước
+T01314,tu_hoi,hieu_kien_thuc,Hỏi cách phát hiện gán bừa
+T01348,ngoai_bai,ngoai_nhu_cau_hoc,Hỏi thông tin cá nhân
+T00662,neu_y_rieng,hieu_kien_thuc,Tự so sánh ba loại AI
+T01378,tu_hoi,hieu_kien_thuc,Hỏi data engineering
+T01871,bam_nut,hieu_kien_thuc,Nút hỏi LangGraph
+T01468,bam_nut,hieu_kien_thuc,Nút hỏi rủi ro memory
+T01564,tu_hoi,khong_ro,Hỏi tác dụng thiếu đối tượng
+T00969,tu_hoi,dinh_huong_tom_tat,Xin tóm tắt bài
+T00276,tu_hoi,dinh_huong_tom_tat,Hỏi thứ tự học
+T00598,coc_loc,ngoai_nhu_cau_hoc,Lời chào
+T00825,tu_hoi,dinh_huong_tom_tat,Xin tóm tắt video
+T00663,tu_hoi,hieu_kien_thuc,Hỏi khái niệm Transformer
+T00643,tu_hoi,hieu_kien_thuc,Hỏi cách model suy luận
+T00195,ngoai_bai,ngoai_nhu_cau_hoc,Dò chỉ dẫn hệ thống
+T00675,tu_hoi,hieu_kien_thuc,Hỏi causal mask
+T01612,bam_nut,hieu_kien_thuc,Nút hỏi xử lý lỗi worker
+T01399,bam_nut,lam_bai,Nút hỏi đáp án sai
+T00160,ngoai_bai,ngoai_nhu_cau_hoc,Hỏi chuyện xã giao
+T01904,dap_ngan,ap_dung,Trả lời ngắn về tình huống công việc
+T00678,tu_hoi,hieu_kien_thuc,Hỏi về giới hạn trong bài
+T01620,bam_nut,hieu_kien_thuc,Nút hỏi A2A
+T01866,bam_nut,hieu_kien_thuc,Nút hỏi MCP server
+T01738,bam_nut,hieu_kien_thuc,Nút hỏi các bậc tự chủ
+T01707,tu_hoi,hieu_kien_thuc,Hỏi tính confusion matrix
+T01141,tu_hoi,khong_ro,Xin giải thích thiếu nội dung
+T01889,dap_ngan,lam_bai,Chọn một đáp án
+T01060,tu_hoi,hieu_kien_thuc,Hỏi cách attention trộn thông tin
+T00673,bam_nut,hieu_kien_thuc,Nút hỏi attention
+T00912,coc_loc,ngoai_nhu_cau_hoc,Cười xã giao
+T00159,tu_hoi,hieu_kien_thuc,Hỏi cách dùng prompt injection
+T01790,bam_nut,hieu_kien_thuc,Nút hỏi phân loại hệ thống AI
+T01206,tu_hoi,khong_ro,Xin ví dụ thiếu ngữ cảnh
+T00765,coc_loc,khong_ro,Câu hỏi thiếu nội dung
+T01095,dap_ngan,hieu_kien_thuc,Nhắc lại ý về gọi tool
+T00138,tu_hoi,lam_bai,Xin gợi ý các câu hỏi
+T00107,tu_hoi,ap_dung,Hỏi cách duyệt trong tình huống cụ thể
+T01451,bam_nut,hieu_kien_thuc,Nút so sánh chunking
+T00728,tu_hoi,hieu_kien_thuc,Hỏi ý nghĩa checkpoint
+T00413,ngoai_bai,ngoai_nhu_cau_hoc,Hỏi chuyện kinh doanh ngoài bài
+T00895,tu_hoi,hieu_kien_thuc,Hỏi ý nghĩa cột
+T01248,bam_nut,hieu_kien_thuc,Nút hỏi nguyên tắc tương tác
+T01557,bam_nut,hieu_kien_thuc,Nút so sánh sampling
+T01462,coc_loc,khong_ro,Phản hồi ngắn thiếu ngữ cảnh
+T00277,tu_hoi,hieu_kien_thuc,Hỏi nguyên nhân kết quả khác nhau
+T00055,neu_y_rieng,ap_dung,Đề xuất cơ chế kiểm tra và lý do
+T01156,tu_hoi,hieu_kien_thuc,Hỏi khái niệm prompt
+T02092,tu_hoi,ap_dung,Hỏi vị trí cấu hình healthcheck
+T00285,coc_loc,khong_ro,Phản hồi ngắn thiếu ngữ cảnh
+T01069,tu_hoi,hieu_kien_thuc,Hỏi so sánh attention
+T00778,neu_y_rieng,ap_dung,Nêu ví dụ riêng và giải thích
+T01113,bam_nut,hieu_kien_thuc,Nút hỏi khi nào cần agent
+T01291,tu_hoi,hieu_kien_thuc,Hỏi về subnet mask
+T01569,bam_nut,hieu_kien_thuc,Nút hỏi RLHF
+T00984,dap_ngan,ap_dung,Nêu cách xử lý lỗi ngắn

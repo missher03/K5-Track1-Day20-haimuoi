@@ -2,3 +2,8 @@
 __pycache__/
 .ipynb_checkpoints/
 *.zip
+
+# Bản trích xuất riêng tư, không đưa hội thoại người học lên Git
+_scratch/
+private_proexport/
+work/dashboard/numbers/chat_vi_tri.csv
